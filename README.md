@@ -124,7 +124,7 @@ My role focused on **Kubernetes deployment, management, and monitoring**.
 
 ---
 
-## 📷 Screenshots (Add Here)
+## 📷 Screenshots 
 <img width="1919" height="978" alt="Screenshot 2026-04-06 214656" src="https://github.com/user-attachments/assets/c0c6b96f-bdda-46f2-ac44-8d0ab5ac86f5" />
 <img width="1919" height="982" alt="Screenshot 2026-04-06 214628" src="https://github.com/user-attachments/assets/15cc7b22-188b-4d48-9909-c55df535babd" />
 
